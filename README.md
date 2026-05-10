@@ -115,8 +115,6 @@ Fiecare utilizator poate vedea și administra doar propriile rețete.
 
 Capturile de ecran le-am atasat in document pdf
 
-HomePage-ul
-![Home]("C:\Users\Bianca\Pictures\Screenshots\homepage.png")
 
 # 6. Referințe
 
